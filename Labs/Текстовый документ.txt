@@ -1,0 +1,7 @@
+ 'NAME': BASE_DIR / 'db.sqlite3',
+Суперпользователь
+Username (leave blank to use 'darth'): GrigoriyBatsuev
+Email address: darthgrigor@gmail.com
+Password: 121345gr
+Password (again): 121345gr
+Superuser created successfully.
